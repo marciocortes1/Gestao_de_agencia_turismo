@@ -5,7 +5,7 @@ Desafio de 5 dias
 ## Descrição
 Aplicação web full stack para gerenciamento de pacotes turísticos, permitindo cadastro e gerenciamento de destinos, atividades, usuários, login com autenticação JWT e reservas.
 
----
+----
 
 ## Tecnologias Utilizadas
 
